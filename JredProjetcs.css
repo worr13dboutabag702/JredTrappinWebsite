@@ -1,0 +1,46 @@
+body { 
+  background-color:Red;
+  font-famliy:"Times New Roman", Times, serif; 
+  font-size: 12pt; 
+  color: #ffffff;/*White for body text*/ 
+  text-align:center;/*Keeps paragraphs center alinged*/ 
+} 
+h1 { 
+  display: inline block; /*shrinks width to fit text*/ 
+  background-color:black;/*background only around text*/ 
+  font-size 32; 
+  color:red: /*bright red text*/
+  padding: 5px 10px; /*space around the text*/ 
+  margin 20px auto; /*centers the h1 horizontally*/ 
+  text-align center; /*centers text inside the h1 box*/ 
+} 
+h2{ 
+  text-align: left;/*keeps paragraph left aligned*/ 
+  background-color: #800000; /*Dark Maroon for body text*/ 
+  color:red; /*bright red text*/
+} 
+img { 
+  display: block;/*makes the image act as a block element*/ 
+  float: left;/*aligns the image to the left*/ 
+  margin: 0 15px 15px 0;/*adds space around image:top right bottom left*/
+}
+p { 
+  background-color: black; 
+  font-family: "Times New Roman",Times, serif; 
+  font-size: 12pt;  
+} 
+p.shrt {
+display: inline-block; /* Shrinks width to fit content */
+background-color: black; /* Optional highlight */
+width: 600px; /* Fixed width of container */
+padding: 5px 10px; /* Optional spacing around text */
+margin: 10px 5px; /* Vertical spacing */
+text-align: center; 
+}
+.row { 
+display: flex; /*Enables horizontal layout*/ 
+gap: 20px; /*Optional space between paragraphs*/ 
+} 
+li { 
+text-align: left;
+}
